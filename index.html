@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+       <link rel="stylesheet" href="css/style.css">
+       <style>
+body {
+  font-family: 'Cairo', sans-serif;
+  background-color: #f7f5f2;
+}
+
+.bg-black {
+  background-color: #000;
+}
+
+.navbar-brand {
+  letter-spacing: 2px;
+}
+
+.card {
+  border: none;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.btn-primary {
+  background-color: #000;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #c9a24d;
+}
+
+.card img {
+  height: 250px;
+  object-fit: cover;
+}
+.hero {
+  background: linear-gradient(to left, #f6f1eb, #f2e6dc);
+  min-height: 90vh;
+}
+
+.hero-title {
+  font-size: 3rem;
+  color: #7a1f3d;
+  font-weight: bold;
+}
+
+.hero-text {
+  color: #555;
+  font-size: 1.1rem;
+}
+
+.btn-hero {
+  background-color: #7a1f3d;
+  color: #fff;
+  padding: 12px 30px;
+  border-radius: 30px;
+  text-decoration: none;
+}
+
+.btn-hero:hover {
+  background-color: #c9a24d;
+  color: #000;
+}
+
+.hero-img {
+  max-height: 450px;
+}
+
+
+
+       </style>
+</head>
+<body>
+ 
+  <!-- Navbar -->
+ <nav class="navbar navbar-expand-lg navbar-dark bg-black py-3">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">AURA</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="mainMenu">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" href="#">الرئيسية</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">العطور</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">تواصل معنا</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">🛒 السلة</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<section class="hero d-flex align-items-center">
+  <div class="container text-center text-md-start">
+    <div class="row align-items-center">
+      
+      <div class="col-md-6">
+        <h1 class="hero-title mb-3">عطر يشبهك</h1>
+        <p class="hero-text mb-4">
+          نفحات شرقية أنثوية، دافئة، تترك أثر لا يُنسى
+        </p>
+        <a href="#products" class="btn btn-hero">تسوقي الآن</a>
+      </div>
+
+      <div class="col-md-6 text-center">
+        <img src="images/hero-perfume.png" class="img-fluid hero-img" alt="Perfume">
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+  <!-- Products Section -->
+  <section id="products" class="container my-5">
+  <h2 class="text-center mb-5" style="color:#7a1f3d;">مجموعة العطور</h2>
+
+  <div class="row">
+    <!-- Product 1 -->
+    <div class="col-md-4 mb-4">
+      <div class="card h-100">
+        <img src="images/p1.jpg" class="card-img-top">
+        <div class="card-body text-center">
+          <h5 class="card-title">Rose Amber</h5>
+          <p class="card-text">مزيج الورد والعنبر بنفحات دافئة</p>
+          <p class="fw-bold">35$</p>
+          <button class="btn btn-primary w-100">أضيفي للسلة</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<form>
+  <div class="mb-3">
+    <label for="exampleInputEmail1" class="form-label">Email address</label>
+    <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+    <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+  </div>
+  <div class="mb-3">
+    <label for="exampleInputPassword1" class="form-label">Password</label>
+    <input type="password" class="form-control" id="exampleInputPassword1">
+  </div>
+  <div class="mb-3 form-check">
+    <input type="checkbox" class="form-check-input" id="exampleCheck1">
+    <label class="form-check-label" for="exampleCheck1">Check me out</label>
+  </div>
+  <button type="submit" class="btn btn-primary">Submit</button>
+</form>
+
+</body>
+</html>

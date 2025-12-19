@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        
+        
+    .hh-1 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 صور جنب بعض */
+    gap: 15px; /* قللنا المسافة */
+    padding: 20px;
+    max-width: 1000px;
+    margin: auto;
+
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #ddd;
+    text-align: center;
+}
+
+
+.na-1 img{
+  
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+
+}
+.na-1:hover {
+    transform: translateY(-5px);
+    transition: 0.3s;
+    box-shadow: 0 0 15px #ccc;
+}
+.na-1 button:hover {
+    background: #444;
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+.na-1 img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: 0.3s; /* مهم حتى ينعمل تأثير سلس */
+}
+
+.na-1 img:hover {
+    transform: scale(1.05); /* تكبير بسيط عند الهوفر */
+    box-shadow: 0 0 15px #aaa; /* ظل خفيف حول الصورة */
+}
+.main-header {
+    display: flex;
+    justify-content: space-between; /* شعار يسار – روابط يمين */
+    align-items: center;
+    padding: 15px 30px;
+    background: #fff;
+    box-shadow: 0 0 10px #ddd;
+  background: #fdf5e6;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+}
+
+.main-header nav {
+    display: flex;
+    gap: 20px; /* مسافة بين الروابط */
+}
+
+.main-header nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.main-header nav a:hover {
+    color: #b57; /* لون أنثوي ناعم */
+}
+
+.main-footer {
+    background: #fdf5e6;
+    padding: 25px 10px;
+    text-align: center;
+    margin-top: 40px;
+    border-top: 1px solid #e5d8c5;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 40px; /* المسافة بين الروابط */
+    margin: 15px 0;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #444;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #b57;
+}
+
+.footer-note {
+    font-size: 14px;
+    color: #777;
+}
+
+.footer-social {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin: 10px 0 15px;
+}
+
+.footer-social a {
+    text-decoration: none;
+    color: #444;
+    font-weight: bold;
+    padding: 6px 12px;
+    background: #fdf5e6;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.footer-social a:hover {
+    background: #b57;
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+.store-title{
+ justify-self: start; /* يخلي العنوان يروح لليمين في اللغة العربية */
+    transform: translateX(80px); /* زحزحة خفيفة لليمين */
+}
+.main-header a:hover {
+    color: #b57;
+    transform: translateY(-2px);
+    transition: 0.3s;
+}
+.right-side a {
+    position: relative;
+    text-decoration: none;
+    color: #444;
+    font-weight: 600;
+    font-size: 18px;
+    padding: 6px 4px;
+    transition: 0.3s ease;
+    font-family: 'Cairo', sans-serif;
+}
+
+.right-side a::after {
+    content: "";
+    position: absolute;
+    bottom: -3px;
+    right: 0;
+    width: 0%;
+    height: 3px;
+    background: #d4a373; /* ذهبي ناعم */
+    transition: 0.3s ease;
+    border-radius: 2px;
+}
+
+.right-side a:hover::after {
+    width: 100%;
+}
+.right-side a:last-child {
+    background: #b57;
+    color: #fff !important;
+    padding: 8px 14px;
+    border-radius: 8px;
+    transition: 0.3s ease;
+}
+
+.right-side a:last-child:hover {
+    background: #a0466f;
+    transform: translateY(-3px);
+    box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+}
+
+
+        
+    </style>
+</head>
+<body>
+    
+    <header class="main-header">
+
+    <div class="left-side">
+        <!-- فيك تحطي السلة هون إذا بدك -->
+    </div>
+<h1 class="store-title"> 🌸<span>متجر العطور الفاخرة</span></h1>
+
+
+    <nav class="right-side">
+        <a href="index.html">الرئيسية</a>
+        <a href="perfumes.html">العطور</a>
+        <a href="contact.html">تواصل معنا</a>
+        <a href="cart.html">🛒 السلة</a>
+    </nav>
+
+</header>
+
+
+    <div style="text-align: left; margin-bottom: 20px;">
+    🛒 السلة: <span id="cart-count">0</span>
+</div>
+
+<div class="hh-1">
+
+
+    <div class="na-1">
+
+        <img src="روز بلاك.jpg" alt="Rose Black">
+        <h2>روز بلاك</h2>
+        <p>رائحة وردية دافئة مع فانيلا ناعمة</p>
+        <p>السعر: 45$</p>
+        <button onclick="addToCart('روز بلاك')">إضافة إلى السلة</button>
+
+    </div>
+
+
+<div class="na-1">
+        
+        <img src="لافندر1.webp" alt="Lavender Night">
+        <h2>لافندر نايت</h2>
+        <p>رائحة هادئة وأنثوية مناسبة للمساء</p>
+        <p>السعر: 40$</p>
+        <button onclick="addToCart('لافندر نايت ')">إضافة إلى السلة</button>
+        </div>
+
+
+<div class="na-1">
+     <img src="سويت.png" alt="Sweet Pearl">
+        <h2>سويت بيرل</h2>
+        <p>رائحة حلوة وخفيفة للاستخدام اليومي</p>
+        <p>السعر: 38$</p>
+        <button onclick="addToCart('سويت بيرل')">إضافة إلى السلة</button>
+        </div>
+
+    <div class="na-1">
+        <img src="جولدن3.webp" alt="Golden Musk">
+        <h2>جولدن مسك</h2>
+        <p>مزيج مسك وعنبر راقٍ وفاخر</p>
+        <p>السعر: 50$</p>
+        <button onclick="addToCart('جولدن مسك')">إضافة إلى السلة</button>
+    </div>
+
+    <div class="na-1">
+    <img src="فانيلا.jpg" alt="Vanilla Smoke">
+    <h2>فانيلا سموك</h2>
+    <p>رائحة دافئة تجمع بين الفانيلا المدخّنة ولمسة خشب ناعمة</p>
+    <p>السعر: 48$</p>
+    <button onclick="addToCart('فانيلا سموك')">إضافة إلى السلة</button>
+</div>
+
+<div class="na-1">
+    <img src="روز غاردين.jfif" alt="Rose Garden">
+    <h2>روز غاردين</h2>
+    <p>مزيج وردي منعش مع لمسة ياسمين خفيفة، أنثوي وناعم</p>
+    <p>السعر: 42$</p>
+    <button onclick="addToCart('روز غاردين')">إضافة إلى السلة</button>
+</div>
+
+        
+
+</div>
+
+<script>
+    let cartCount = 0;
+
+    function addToCart(productName) {
+        cartCount++;
+        document.getElementById("cart-count").innerText = cartCount;
+        alert(productName + " تمت إضافته إلى السلة");
+    }
+</script>
+
+<footer class="main-footer">
+
+    <div class="footer-links">
+        <a href="index.html">الرئيسية</a>
+        <a href="perfumes.html">العطور</a>
+        <a href="contact.html">تواصل معنا</a>
+    </div>
+
+    <div class="footer-social">
+        <a href="https://wa.me/9639XXXXXXX" target="_blank">واتساب</a>
+        <a href="https://www.instagram.com/yourpage" target="_blank">إنستغرام</a>
+        <a href="https://www.facebook.com/yourpage" target="_blank">فيسبوك</a>
+    </div>
+
+    <p class="footer-note">© 2025 متجر العطور الفاخر – منتج بحر وطنيه</p>
+
+</footer>
+
+
+
+</body>
+</html>
